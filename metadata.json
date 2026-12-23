@@ -1,0 +1,6 @@
+{
+  "name": "Bolt",
+  "description": "Personal timetable & Habitica-style task scheduler, color-labeled calendar, MyMoney INR finance suite with loans and investments, encrypted password vault, alarms, themes, and optional Google Drive backup.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
